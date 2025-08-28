@@ -1,0 +1,5 @@
+clean_summary,issue_type,priority,task_assignee,task_deadline,status,project_name,project_type,project_lead,project_description,resolution,text_length,date_added
+revamp login ui	,story,medium,alice johnson,,progress,New Project,software,AI System,AI-generated task,unresolved,16,2025-06-28 11:47:41
+revamp login ui	,story,medium,alice johnson,,progress,New Project,software,AI System,AI-generated task,unresolved,16,2025-06-28 11:50:36
+update tracking system advanced ,story,low,reema desai,2025-07-31,progress,New Project,software,AI System,AI-generated task,unresolved,32,2025-07-29 21:08:56
+Make this app Notification ,story,critical,brian kim,,progress,New Project,software,AI System,AI-generated task,unresolved,27,2025-08-08 12:22:31
